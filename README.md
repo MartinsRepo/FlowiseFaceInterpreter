@@ -1,4 +1,11 @@
-![intro](./galleries/intro.png)
+![attention](./galleries/attention.png)
+
+
+# FLOWISE and ECAL are depreciated
+Flowise and ECAL are stopped. This project is archived now.
+A new development has bee started in https://github.com/MartinsRepo/VisualContextEngine
+Further information you find here
+
 # FlowiseMesh - Textual Facedescription with LLM
 
 ## License 
